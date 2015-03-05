@@ -29,3 +29,5 @@ location / {
     try_files $uri $uri/ /index.php$is_args$args;
 }
 ```
+
+This [tutorial](https://www.digitalocean.com/community/tutorials/how-to-install-laravel-with-nginx-on-an-ubuntu-12-04-lts-vps) explains how to setup the application (built with laravel) with Nginx.
