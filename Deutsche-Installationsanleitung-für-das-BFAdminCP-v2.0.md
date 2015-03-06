@@ -5,7 +5,7 @@ Dieses Tool wurde ursprünglich ausschließlich für [ADKGamers](http://www.adkg
 
 # Übersicht
 
-Das BFAdminCP ist ein webbasierte Admin-Tool, das ausschließlich mit [AdKats](https://github.com/ColColonCleaner/AdKat(https://github.com/ColColonCleaner/AdKats) (v5.2 +) und [XpKillers Chat, GUID, Statistiken und MapStats Logger](https://forum.myrcon.com/showthread.php?6698) (v1.0.0.2) arbeitet. Die Software wurde mit dem [Laravel](http://laravel.com/) PHP-Framework zur Beschleunigung der Entwicklungszeit und der Reduzierung des Arbeitsaufwandes erstellt.
+Das BFAdminCP ist ein webbasierte Admin-Tool, das ausschließlich mit [AdKats](https://github.com/ColColonCleaner/AdKats) (v5.2 +) und [XpKillers Chat, GUID, Statistiken und MapStats Logger](https://forum.myrcon.com/showthread.php?6698) (v1.0.0.2) arbeitet. Die Software wurde mit dem [Laravel](http://laravel.com/) PHP-Framework zur Beschleunigung der Entwicklungszeit und der Reduzierung des Arbeitsaufwandes erstellt.
 
 # Voraussetzungen
 
