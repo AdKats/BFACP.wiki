@@ -37,22 +37,22 @@ Download der aktuellen Version [hier](http://www.adkgamers.com/files/file/35-web
 Als nächstes müssen wir einen "encryption key" erstellen. Das ist WICHTIG!! Der zur Verfügung gestellte Standardschlüssel ist nur ein Platzhalter und ist unsicher. Es gibt zwei Möglichkeiten, diesen Key zu erstellen: 1. wenn PHP auf dem System installiert ist, wird in einer Eingabeaufforderung in das Verzeichnis gewechselt, in das die Anwendung extrahiert wurde, und der folgende Befehl ausgeführt: `artisan key:generate`. Dies wird den Key erstellen und in der Datei `app.php` im `app/config`-Ordner aktualisieren. Wenn kein Zugriff auf Kommandozeile  oder PHP auf dem aktuellen System besteht, habe ich eine Seite, wo eine zufällige 32-Zeichen-Kette erstellt wird. Ich speichere diese NICHT und sie werden bei jeder Aktualisierung der Seite zufällig generiert. [Hier](http://api.gamerethos.net/random_key) befindet sich diese Seite. Sobald der Key erstellt ist, muss er in die Konfigurationsdatei app.php in den Verschlüsselungscode-Bereich eingesetzt werden. `YourSecretKey !!!` wird mit dem Key, der erzeugt wurde, ersetzt. Standardmäßig wird es so aussehen.
 
 
-    
-    /*
-    |--------------------------------------------------------------------------
-    | Encryption Key
-    |--------------------------------------------------------------------------
-    |
-    | This key is used by the Illuminate encrypter service and should be set
-    | to a random, 32 character string, otherwise these encrypted strings
-    | will not be safe. Please do this before deploying an application!
-    |
-    */
+```PHP
+/*
+|--------------------------------------------------------------------------
+| Encryption Key
+|--------------------------------------------------------------------------
+|
+| This key is used by the Illuminate encrypter service and should be set
+| to a random, 32 character string, otherwise these encrypted strings
+| will not be safe. Please do this before deploying an application!
+|
+*/
 
-    'key' => 'YourSecretKey!!!',
+'key' => 'YourSecretKey!!!',
 
-    'cipher' => MCRYPT_RIJNDAEL_256,
-
+'cipher' => MCRYPT_RIJNDAEL_256,
+```
 
 
 Danach wird die gesamte Anwendung auf den Webserver hochgeladen. Es wird UNBEDINGT eine Subdomain benötigt. Diese muss im Webserver so konfiguriert sein, dass sie in das `/public`-Verzeichnis zeigt. Nach dem Hochladen müssen einige Dateien und Ordner geändert werden: Die Berechtigungen der Dateien und Ordner unter app/storage rekursiv auf 0777.
@@ -64,22 +64,23 @@ Wenn alles gut gegangen ist, war die Installation erfolgreich. Wenn dies die ers
 #Standardlogin
 
 **Benutzername:** admin
-**Passwort:**: password
+
+**Passwort:** password
 
 Der Standardnamen und das Kennwort kann über **Site Management > Users > Admin > Edit User** geändert werden.
 
 Falls es sich um ein Upgrade von einer älteren Version (v1.4.4) handelt, bitte folgende Abfrage ausführen, nachdem `YourNameHere` mit einem anderen Benutzernamen ersetzt wurde.
 
 
-
-    UPDATE `bfadmincp_assigned_roles`
+```SQL
+UPDATE `bfadmincp_assigned_roles`
         INNER JOIN
-    `bfadmincp_users` ON `bfadmincp_assigned_roles`.`user_id` = `bfadmincp_users`.`id`
-    SET
+    `bfadmincp_users` ON `bfadmincp_assigned_roles`.`user_id` = `bfadmincp_users`.`id` 
+SET 
     `role_id` = 1
-    WHERE
+WHERE
     `username` = 'YourNameHere'
-
+```
 
 
 Falls irgendwelche Fragen auftauchen oder beim Einrichten Hilfe benötigt wird, kann [hier](http://www.adkgamers.com/forum/265-adk-web-dev-support/) ein Beitrag eröffnet werden.
@@ -87,6 +88,5 @@ Falls irgendwelche Fragen auftauchen oder beim Einrichten Hilfe benötigt wird, 
 Für Anregungen/Bugs erstellen Sie bitte ein Ticket [hier](https://github.com/Prophet731/BFAdminCP/issues)
 
 [FAQ](https://github.com/Prophet731/BFAdminCP/wiki/FAQ)
-
 
 
