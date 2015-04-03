@@ -14,7 +14,7 @@ Now to add your server(s) click on Game Settings under Site Management and click
 
 Now Uptime Robot will probe your servers every 5 minutes and report when it goes down or comes back online. 
 
-# #5 Error: Connection could not be established on live scoreboard
+# #5 Error: Connection could not be established to game server
 
 This will happen when the application can not connect to your game server from your web server. You will need to open the RCON port on your web server on the TCP outgoing connection.
 
