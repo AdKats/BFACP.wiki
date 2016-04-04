@@ -17,5 +17,4 @@ SET
         LIMIT 1)
 WHERE
     a.logPlayerID IS NULL
-        AND a.logSoldierName != 'Server'
 ```
