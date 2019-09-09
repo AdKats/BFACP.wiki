@@ -4,7 +4,7 @@ You will get this error if the BFAdminCP could not find the tables for AdKats an
 
 # #3 Could not set the encryption key
 
-You may use [this site] (https://passwordsgenerator.net) to generate one. Set the password length to 32 and uncheck the include symbols box.
+You may use [this site](https://passwordsgenerator.net) to generate one. Set the password length to 32 and uncheck the include symbols box.
 
 # #4 Setting up UptimeRobot
 
